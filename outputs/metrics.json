@@ -1,0 +1,88 @@
+{
+  "threshold_percentile": 98.5,
+  "threshold": 1.034617,
+  "train_normal_rows": 8865,
+  "test_total_rows": 3000,
+  "models": {
+    "Autoencoder": {
+      "precision": 0.4592,
+      "recall": 1.0,
+      "f1": 0.6294,
+      "fraud_caught": 45,
+      "total_test_fraud": 45,
+      "flagged_count": 98
+    },
+    "IsolationForest": {
+      "precision": 0.5116,
+      "recall": 0.9778,
+      "f1": 0.6718,
+      "fraud_caught": 44,
+      "total_test_fraud": 45,
+      "flagged_count": 86
+    },
+    "OneClassSVM": {
+      "precision": 0.36,
+      "recall": 1.0,
+      "f1": 0.5294,
+      "fraud_caught": 45,
+      "total_test_fraud": 45,
+      "flagged_count": 125
+    }
+  },
+  "threshold_sweep": [
+    {
+      "percentile": 95.0,
+      "threshold": 0.892417,
+      "precision": 0.2074,
+      "recall": 1.0,
+      "f1": 0.3435,
+      "fraud_caught": 45,
+      "flagged_count": 217
+    },
+    {
+      "percentile": 97.0,
+      "threshold": 0.96062,
+      "precision": 0.3041,
+      "recall": 1.0,
+      "f1": 0.4663,
+      "fraud_caught": 45,
+      "flagged_count": 148
+    },
+    {
+      "percentile": 98.0,
+      "threshold": 1.002688,
+      "precision": 0.3947,
+      "recall": 1.0,
+      "f1": 0.566,
+      "fraud_caught": 45,
+      "flagged_count": 114
+    },
+    {
+      "percentile": 98.5,
+      "threshold": 1.034617,
+      "precision": 0.4592,
+      "recall": 1.0,
+      "f1": 0.6294,
+      "fraud_caught": 45,
+      "flagged_count": 98
+    },
+    {
+      "percentile": 99.0,
+      "threshold": 1.07983,
+      "precision": 0.5556,
+      "recall": 1.0,
+      "f1": 0.7143,
+      "fraud_caught": 45,
+      "flagged_count": 81
+    },
+    {
+      "percentile": 99.5,
+      "threshold": 1.154062,
+      "precision": 0.7759,
+      "recall": 1.0,
+      "f1": 0.8738,
+      "fraud_caught": 45,
+      "flagged_count": 58
+    }
+  ]
+}
