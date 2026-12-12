@@ -30,7 +30,7 @@ fraud-detection-autoencoder-final/
 └── .gitignore
 ```
 
-## Quick Start
+## Steps to Run
 
 1. **Install dependencies**
    ```bash
